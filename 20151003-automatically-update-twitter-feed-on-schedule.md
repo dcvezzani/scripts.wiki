@@ -7,7 +7,7 @@ I love how my mobile app shows the new quotes as they come in, without my needin
 
 First, the AppleScript.
 
-AppleScript
+[AppleScript](https://github.com/dcvezzani/scripts/blob/master/refresh-twitter.scpt)
 
     (* refresh-twitter.scpt *)
     tell application "System Events"
